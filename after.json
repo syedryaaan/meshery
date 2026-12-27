@@ -1,0 +1,42 @@
+{
+  "role": {
+    "type": "role",
+    "value": "button"
+  },
+  "name": {
+    "type": "computedString",
+    "value": "About environments",
+    "sources": [
+      {
+        "type": "relatedElement",
+        "attribute": "aria-labelledby"
+      },
+      {
+        "type": "attribute",
+        "value": {
+          "type": "computedString",
+          "value": "About environments"
+        },
+        "attribute": "aria-label",
+        "attributeValue": {
+          "type": "string",
+          "value": "About environments"
+        }
+      },
+      {
+        "type": "relatedElement",
+        "superseded": true,
+        "nativeSource": "label"
+      },
+      {
+        "type": "contents",
+        "superseded": true
+      },
+      {
+        "type": "attribute",
+        "attribute": "title",
+        "superseded": true
+      }
+    ]
+  }
+}
